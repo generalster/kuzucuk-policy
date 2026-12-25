@@ -6,11 +6,11 @@ permalink: /privacy-policy
 
 <div class="lang-tr" markdown="1">
 
-# SleepyMommy — Gizlilik Politikası
+# Kuzucuk — Gizlilik Politikası
 
 **Son güncelleme:** 3 Nisan 2026
 
-BabySleep tarafından geliştirilen **SleepyMommy** uygulaması, isteğe bağlı uygulama içi satın alma seçenekleri sunan ücretsiz bir hizmettir. Bu sayfa; Hizmetimizi kullanmaya karar veren ziyaretçileri, kişisel bilgilerin toplanması, kullanılması ve ifşa edilmesiyle ilgili politikalarımız hakkında bilgilendirmek amacıyla hazırlanmıştır.
+Sugar Studio tarafından geliştirilen **Kuzucuk** uygulaması, isteğe bağlı uygulama içi satın alma seçenekleri sunan ücretsiz bir hizmettir. Bu sayfa; Hizmetimizi kullanmaya karar veren ziyaretçileri, kişisel bilgilerin toplanması, kullanılması ve ifşa edilmesiyle ilgili politikalarımız hakkında bilgilendirmek amacıyla hazırlanmıştır.
 
 ---
 
@@ -25,7 +25,7 @@ Kişisel olarak tanımlanabilir herhangi bir bilgiyi **harici olarak toplamıyor
 
 ## Cihazınızda Saklanan Veriler
 
-SleepyMommy, aşağıdaki verileri cihazınızda güvenli bir yerel veritabanı aracılığıyla saklar:
+Kuzucuk, aşağıdaki verileri cihazınızda güvenli bir yerel veritabanı aracılığıyla saklar:
 
 | Veri Türü | Amaç |
 |-----------|------|
@@ -43,13 +43,13 @@ Bu veriler **cihazınızı hiçbir zaman terk etmez** ve bize ya da herhangi bir
 
 ## Mikrofon Erişimi
 
-SleepyMommy, bebek telsizi özelliği için cihazınızın **mikrofonuna** erişim talep eder. Bu özellik bebek ağlamasını algılayarak yerel bildirimler gönderir. Ses, cihazınızda gerçek zamanlı olarak işlenir; **hiçbir zaman kaydedilmez, depolanmaz veya iletilmez**.
+Kuzucuk, bebek telsizi özelliği için cihazınızın **mikrofonuna** erişim talep eder. Bu özellik bebek ağlamasını algılayarak yerel bildirimler gönderir. Ses, cihazınızda gerçek zamanlı olarak işlenir; **hiçbir zaman kaydedilmez, depolanmaz veya iletilmez**.
 
 ---
 
 ## Medya / Fotoğraf Erişimi
 
-SleepyMommy, Anılar bölümüne fotoğraf ve video ekleyebilmeniz için cihazınızın **fotoğraf galerisine** (`READ_MEDIA_IMAGES`) erişim talep eder. Seçilen medya, uygulamanın özel depolama alanında yerel olarak saklanır.
+Kuzucuk, Anılar bölümüne fotoğraf ve video ekleyebilmeniz için cihazınızın **fotoğraf galerisine** (`READ_MEDIA_IMAGES`) erişim talep eder. Seçilen medya, uygulamanın özel depolama alanında yerel olarak saklanır.
 
 ---
 
@@ -67,7 +67,7 @@ Bu bildirimler tamamen cihazda oluşturulur ve herhangi bir harici hizmet içerm
 
 ## Uygulama İçi Satın Almalar
 
-SleepyMommy, premium özelliklerin kilidini açmak için isteğe bağlı uygulama içi satın almalar sunar. Satın almalar **Google Play Billing** tarafından güvenli biçimde işlenir. Ödeme bilgilerinizi toplamıyor veya saklamıyoruz.
+Kuzucuk, premium özelliklerin kilidini açmak için isteğe bağlı uygulama içi satın almalar sunar. Satın almalar **Google Play Billing** tarafından güvenli biçimde işlenir. Ödeme bilgilerinizi toplamıyor veya saklamıyoruz.
 
 ---
 
@@ -85,7 +85,7 @@ Uygulamada bir hata oluşması durumunda cihazınızda Günlük Verisi adı veri
 
 ## Üçüncü Taraf Hizmetler
 
-SleepyMommy herhangi bir üçüncü taraf analitik, reklam veya kilitlenme raporlama hizmeti **kullanmamaktadır**. Tek üçüncü taraf entegrasyonu, uygulama içi satın almalar için kullanılan **Google Play Billing**'dir.
+Kuzucuk herhangi bir üçüncü taraf analitik, reklam veya kilitlenme raporlama hizmeti **kullanmamaktadır**. Tek üçüncü taraf entegrasyonu, uygulama içi satın almalar için kullanılan **Google Play Billing**'dir.
 
 ---
 
@@ -97,7 +97,7 @@ Güveninize değer veriyoruz. Uygulama tarafından toplanan tüm veriler, Androi
 
 ## Çocukların Gizliliği
 
-SleepyMommy, ebeveynler ve bakıcılar için tasarlanmıştır. Uygulama, **13 yaşın altındaki çocuklardan** bilerek kişisel olarak tanımlanabilir bilgi toplamaz.
+Kuzucuk, ebeveynler ve bakıcılar için tasarlanmıştır. Uygulama, **13 yaşın altındaki çocuklardan** bilerek kişisel olarak tanımlanabilir bilgi toplamaz.
 
 ---
 
@@ -125,11 +125,11 @@ Gizlilik Politikamızı zaman zaman güncelleyebiliriz. Değişiklikler bu sayfa
 
 <div class="lang-en" markdown="1">
 
-# SleepyMommy — Privacy Policy
+# Kuzucuk — Privacy Policy
 
 **Last updated:** April 3, 2026
 
-**SleepyMommy**, developed by BabySleep, is a free service with optional in-app purchases. This page informs visitors about our policies regarding the collection, use, and disclosure of personal information for those who decide to use our Service.
+**Kuzucuk**, developed by Sugar Studio, is a free service with optional in-app purchases. This page informs visitors about our policies regarding the collection, use, and disclosure of personal information for those who decide to use our Service.
 
 ---
 
@@ -143,7 +143,7 @@ We do **not** externally collect, store, or share any personally identifiable in
 
 ## Data Stored on Your Device
 
-SleepyMommy stores the following data on your device through a secure local database:
+Kuzucuk stores the following data on your device through a secure local database:
 
 | Data Type | Purpose |
 |-----------|---------|
@@ -161,13 +161,13 @@ This data **never leaves your device** and is not shared with us or any third pa
 
 ## Microphone Access
 
-SleepyMommy requests access to your device's **microphone** for the baby monitor feature. This feature detects baby crying and sends local notifications. Audio is processed in real time on your device and is **never recorded, stored, or transmitted**.
+Kuzucuk requests access to your device's **microphone** for the baby monitor feature. This feature detects baby crying and sends local notifications. Audio is processed in real time on your device and is **never recorded, stored, or transmitted**.
 
 ---
 
 ## Media / Photo Access
 
-SleepyMommy requests access to your device's **photo gallery** (`READ_MEDIA_IMAGES`) so you can add photos and videos to the Memories section. Selected media is stored locally in the app's private storage.
+Kuzucuk requests access to your device's **photo gallery** (`READ_MEDIA_IMAGES`) so you can add photos and videos to the Memories section. Selected media is stored locally in the app's private storage.
 
 ---
 
@@ -185,7 +185,7 @@ These notifications are generated entirely on the device and do not involve any 
 
 ## In-App Purchases
 
-SleepyMommy offers optional in-app purchases to unlock premium features. Purchases are securely processed by **Google Play Billing**. We do not collect or store your payment information.
+Kuzucuk offers optional in-app purchases to unlock premium features. Purchases are securely processed by **Google Play Billing**. We do not collect or store your payment information.
 
 ---
 
@@ -203,7 +203,7 @@ In the event of an error, log data may be collected on your device. This data ma
 
 ## Third-Party Services
 
-SleepyMommy does **not** use any third-party analytics, advertising, or crash reporting services. The only third-party integration is **Google Play Billing** for in-app purchases.
+Kuzucuk does **not** use any third-party analytics, advertising, or crash reporting services. The only third-party integration is **Google Play Billing** for in-app purchases.
 
 ---
 
@@ -215,7 +215,7 @@ We value your trust. All data collected by the app is stored using Android's sec
 
 ## Children's Privacy
 
-SleepyMommy is designed for parents and caregivers. The app does not knowingly collect personally identifiable information from **children under 13**.
+Kuzucuk is designed for parents and caregivers. The app does not knowingly collect personally identifiable information from **children under 13**.
 
 ---
 

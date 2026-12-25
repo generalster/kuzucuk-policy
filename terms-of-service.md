@@ -6,21 +6,21 @@ permalink: /terms-of-service
 
 <div class="lang-tr" markdown="1">
 
-# SleepyMommy — Kullanıcı Sözleşmesi
+# Kuzucuk — Kullanıcı Sözleşmesi
 
 **Son güncelleme:** 3 Nisan 2026
 
-Bu Kullanıcı Sözleşmesi ("Sözleşme"), BabySleep ("biz", "bize", "bizim") tarafından geliştirilen **SleepyMommy** mobil uygulamasını ("Uygulama") kullanan bireyler ("Kullanıcı", "siz") arasındaki yasal ilişkiyi düzenler.
+Bu Kullanıcı Sözleşmesi ("Sözleşme"), Sugar Studio ("biz", "bize", "bizim") tarafından geliştirilen **Kuzucuk** mobil uygulamasını ("Uygulama") kullanan bireyler ("Kullanıcı", "siz") arasındaki yasal ilişkiyi düzenler.
 
 Uygulamayı indirerek veya kullanarak bu Sözleşme'nin tüm koşullarını okuduğunuzu, anladığınızı ve kabul ettiğinizi beyan edersiniz.
 
-👉 [Standart Son Kullanıcı Lisans Sözleşmesi (EULA)'yı görüntüle](https://generalster.github.io/sleepymommy-policy/eula)
+👉 [Standart Son Kullanıcı Lisans Sözleşmesi (EULA)'yı görüntüle](https://generalster.github.io/kuzucuk-policy/eula)
 
 ---
 
 ## 1. Hizmetin Tanımı
 
-SleepyMommy; ebeveynlerin ve bakıcıların bebeklerinin uyku, beslenme, büyüme ve gelişim süreçlerini takip etmelerine yardımcı olmak amacıyla tasarlanmış bir mobil uygulamadır. Uygulama şu özellikleri sunar:
+Kuzucuk; ebeveynlerin ve bakıcıların bebeklerinin uyku, beslenme, büyüme ve gelişim süreçlerini takip etmelerine yardımcı olmak amacıyla tasarlanmış bir mobil uygulamadır. Uygulama şu özellikleri sunar:
 
 - Uyku ve beslenme takibi
 - Büyüme ve gelişim grafikleri
@@ -61,7 +61,7 @@ Aşağıdaki eylemler kesinlikle yasaktır:
 
 ### 3.1 Yerel Depolama
 
-Uygulamaya girdiğiniz tüm veriler yalnızca **cihazınızda yerel olarak saklanır**. Bu veriler BabySleep sunucularına iletilmez.
+Uygulamaya girdiğiniz tüm veriler yalnızca **cihazınızda yerel olarak saklanır**. Bu veriler Sugar Studio sunucularına iletilmez.
 
 ### 3.2 Kullanıcı Sorumluluğu
 
@@ -72,7 +72,7 @@ Aşağıdaki konularda yalnızca siz sorumlusunuz:
 
 ### 3.3 Tıbbi Sorumluluk Reddi
 
-SleepyMommy bir **tıbbi cihaz değildir** ve tıbbi tavsiye sunmaz. Uygulamadaki hiçbir içerik profesyonel tıbbi tavsiye, tanı veya tedavinin yerine geçemez. Bebeğinizin sağlığıyla ilgili tüm kararlar için daima nitelikli bir sağlık uzmanına danışınız.
+Kuzucuk bir **tıbbi cihaz değildir** ve tıbbi tavsiye sunmaz. Uygulamadaki hiçbir içerik profesyonel tıbbi tavsiye, tanı veya tedavinin yerine geçemez. Bebeğinizin sağlığıyla ilgili tüm kararlar için daima nitelikli bir sağlık uzmanına danışınız.
 
 ---
 
@@ -84,7 +84,7 @@ Uygulama, ücretsiz temel özellikler ile isteğe bağlı ücretli premium özel
 
 ### 4.2 Satın Alma İşlemi
 
-Tüm satın almalar **Google Play Store** üzerinden gerçekleştirilir. Ödeme bilgilerinize BabySleep erişemez.
+Tüm satın almalar **Google Play Store** üzerinden gerçekleştirilir. Ödeme bilgilerinize Sugar Studio erişemez.
 
 ### 4.3 İade Politikası
 
@@ -100,7 +100,7 @@ Abonelik varsa Google Play hesabınız üzerinden iptal edebilirsiniz. İptal, m
 
 ### 5.1 Uygulama Mülkiyeti
 
-SleepyMommy uygulaması, kaynak kodu, tasarımı, logosu ve içeriği dahil tüm fikri mülkiyet hakları BabySleep'e aittir.
+Kuzucuk uygulaması, kaynak kodu, tasarımı, logosu ve içeriği dahil tüm fikri mülkiyet hakları Sugar Studio'e aittir.
 
 ### 5.2 Kullanım Lisansı
 
@@ -112,11 +112,11 @@ Bu Sözleşme'yi kabul ederek; Uygulamayı yalnızca kişisel ve ticari olmayan 
 
 ### 6.1 Garantisiz Hizmet
 
-Uygulama **"olduğu gibi"** sunulmaktadır. BabySleep, açık veya zımni hiçbir garanti vermez.
+Uygulama **"olduğu gibi"** sunulmaktadır. Sugar Studio, açık veya zımni hiçbir garanti vermez.
 
 ### 6.2 Sorumluluk Reddi
 
-BabySleep, aşağıdaki durumlardan kaynaklanan zararlardan sorumlu tutulamaz:
+Sugar Studio, aşağıdaki durumlardan kaynaklanan zararlardan sorumlu tutulamaz:
 - Uygulama kullanımından veya kullanılamamasından doğan zararlar
 - Veri kaybı veya bozulması
 - Uygulama verilerine dayanılarak alınan kararlardan doğan sonuçlar
@@ -125,7 +125,7 @@ BabySleep, aşağıdaki durumlardan kaynaklanan zararlardan sorumlu tutulamaz:
 
 ## 7. Değişiklikler
 
-BabySleep, bu Sözleşme'yi herhangi bir zamanda güncelleme hakkını saklı tutar. Değişiklikler bu sayfanın üstündeki "Son güncelleme" tarihi değiştirilerek duyurulur.
+Sugar Studio, bu Sözleşme'yi herhangi bir zamanda güncelleme hakkını saklı tutar. Değişiklikler bu sayfanın üstündeki "Son güncelleme" tarihi değiştirilerek duyurulur.
 
 ---
 
@@ -149,21 +149,21 @@ Bu Sözleşme'nin herhangi bir hükmünün geçersiz olduğu tespit edilirse, ge
 
 <div class="lang-en" markdown="1">
 
-# SleepyMommy — Terms of Service
+# Kuzucuk — Terms of Service
 
 **Last updated:** April 3, 2026
 
-These Terms of Service ("Terms") govern the legal relationship between BabySleep ("we", "us", "our") and individuals ("User", "you") who use the **SleepyMommy** mobile application ("App").
+These Terms of Service ("Terms") govern the legal relationship between Sugar Studio ("we", "us", "our") and individuals ("User", "you") who use the **Kuzucuk** mobile application ("App").
 
 By downloading or using the App, you declare that you have read, understood, and accepted all of these Terms.
 
-👉 [View the Standard End User License Agreement (EULA)](https://generalster.github.io/sleepymommy-policy/eula)
+👉 [View the Standard End User License Agreement (EULA)](https://generalster.github.io/kuzucuk-policy/eula)
 
 ---
 
 ## 1. Description of Service
 
-SleepyMommy is a mobile application designed to help parents and caregivers track their baby's sleep, feeding, growth, and development. The app offers:
+Kuzucuk is a mobile application designed to help parents and caregivers track their baby's sleep, feeding, growth, and development. The app offers:
 
 - Sleep and feeding tracking
 - Growth and development charts
@@ -204,7 +204,7 @@ The following actions are strictly prohibited:
 
 ### 3.1 Local Storage
 
-All data you enter into the App is stored **locally on your device only**. This data is not transmitted to BabySleep servers.
+All data you enter into the App is stored **locally on your device only**. This data is not transmitted to Sugar Studio servers.
 
 ### 3.2 User Responsibility
 
@@ -215,7 +215,7 @@ You are solely responsible for:
 
 ### 3.3 Medical Disclaimer
 
-SleepyMommy is **not a medical device** and does not provide medical advice. No content in the App can replace professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for all decisions regarding your baby's health.
+Kuzucuk is **not a medical device** and does not provide medical advice. No content in the App can replace professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for all decisions regarding your baby's health.
 
 ---
 
@@ -227,7 +227,7 @@ The App offers free basic features as well as optional paid premium features.
 
 ### 4.2 Purchase Process
 
-All purchases are made through the **Google Play Store**. BabySleep does not have access to your payment information.
+All purchases are made through the **Google Play Store**. Sugar Studio does not have access to your payment information.
 
 ### 4.3 Refund Policy
 
@@ -243,7 +243,7 @@ Subscriptions (if any) can be cancelled through your Google Play account. Cancel
 
 ### 5.1 App Ownership
 
-All intellectual property rights in the SleepyMommy app, including its source code, design, logo, and content, belong to BabySleep.
+All intellectual property rights in the Kuzucuk app, including its source code, design, logo, and content, belong to Sugar Studio.
 
 ### 5.2 License
 
@@ -255,11 +255,11 @@ By accepting these Terms, you are granted a limited, non-exclusive, non-transfer
 
 ### 6.1 No Warranty
 
-The App is provided **"as is"**. BabySleep makes no express or implied warranties.
+The App is provided **"as is"**. Sugar Studio makes no express or implied warranties.
 
 ### 6.2 Disclaimer
 
-BabySleep is not liable for damages arising from:
+Sugar Studio is not liable for damages arising from:
 - Use of or inability to use the App
 - Data loss or corruption
 - Consequences of decisions made based on App data
@@ -268,7 +268,7 @@ BabySleep is not liable for damages arising from:
 
 ## 7. Changes
 
-BabySleep reserves the right to update these Terms at any time. Changes are announced by updating the "Last updated" date at the top of this page.
+Sugar Studio reserves the right to update these Terms at any time. Changes are announced by updating the "Last updated" date at the top of this page.
 
 ---
 
