@@ -8,236 +8,124 @@ permalink: /eula
 
 # Kuzucuk — Son Kullanıcı Lisans Sözleşmesi (EULA)
 
-**Son güncelleme:** 3 Nisan 2026
+**Son güncelleme:** 27 Aralık 2026 · **Sürüm 3.0**
 
-Bu Son Kullanıcı Lisans Sözleşmesi ("EULA"), Sugar Studio ("Lisans Veren", "biz", "bize") ile **Kuzucuk** mobil uygulamasını ("Uygulama") indiren veya kullanan bireyler ("Son Kullanıcı", "siz") arasında akdedilmiş yasal bir sözleşmedir.
-
-Uygulamayı indirerek, yükleyerek veya kullanarak bu EULA'nın tüm koşullarını kabul etmiş sayılırsınız. Koşulları kabul etmiyorsanız Uygulamayı yüklemeyin veya kullanmayın.
+Bu sözleşme, **Sugar Studio** ile Apple App Store ve/veya Google Play Store üzerinden Kuzucuk uygulamasını indiren **18 yaş ve üzeri** kullanıcı ("Son Kullanıcı") arasında akdedilmiştir. Uygulamayı indirerek bu sözleşmeyi ve ayrılmaz parçası olan [Kullanım Koşulları](/kuzucuk-policy/terms-of-service) ile [Gizlilik Politikası](/kuzucuk-policy/privacy-policy) hükümlerini kabul edersiniz.
 
 ---
 
-## 1. Taraflar ve Kapsam
+## 1. Lisans Hakkı
 
-Bu sözleşme; Apple App Store ve/veya Google Play Store üzerinden dağıtılan Kuzucuk mobil uygulamasının kullanımını düzenler. Uygulama, iOS ve Android platformlarında kullanılabilir.
-
----
-
-## 2. Lisans Hakkı
-
-Sugar Studio, size aşağıdaki koşullarla sınırlı, münhasır olmayan, devredilemez, geri alınabilir bir lisans vermektedir:
-
-- Uygulamayı, sahip olduğunuz veya kontrol ettiğiniz Apple veya Android cihazlarda kullanabilirsiniz.
-- Bu lisans yalnızca kişisel, ticari olmayan amaçlarla kullanım içindir.
-- Lisans; uygulamanın kaynak koduna, tasarım öğelerine veya altta yatan sistemlerine erişim hakkı vermez.
+Sugar Studio, size kişisel ve ticari olmayan kullanım için sınırlı, münhasır olmayan, devredilemez ve geri alınabilir bir kullanım lisansı verir.
 
 ---
 
-## 3. Kısıtlamalar
+## 2. Kısıtlamalar
 
-Aşağıdaki eylemler kesinlikle yasaktır:
-
-- Uygulamayı kopyalamak, değiştirmek veya türev çalışmalar oluşturmak
-- Tersine mühendislik yapmak, kaynak koda erişmeye çalışmak veya decompile etmek
-- Uygulamayı satmak, kiralamak, devretmek veya lisanslamak
-- Uygulamayı herhangi bir ticari faaliyette kullanmak
-- Uygulamadan kötü amaçlı içerik veya kötü amaçlı yazılım dağıtmak
-- Uygulamanın güvenlik mekanizmalarını aşmaya çalışmak
+- Yazılımı kopyalamak, dağıtmak veya modifiye etmek.
+- Tersine mühendislik (Reverse Engineering) veya kaynak koda yetkisiz erişim girişiminde bulunmak.
+- Uygulamayı üçüncü şahıslara kiralamak, alt lisanslamak veya satmak.
 
 ---
 
-## 4. Uygulama İçi Satın Almalar
+## 3. Fikri Mülkiyet ve İçerik Hakları
 
-Uygulama, isteğe bağlı ücretli özellikler ("Premium") sunabilir. Tüm satın almalar ilgili mağaza (Apple App Store veya Google Play) üzerinden işlenir ve ilgili mağazanın ödeme koşullarına tabidir. Sugar Studio ödeme bilgilerinizi işlemez veya saklamaz.
-
----
-
-## 5. Güncellemeler
-
-Sugar Studio, Uygulamayı herhangi bir zamanda güncelleme, değiştirme veya sonlandırma hakkını saklı tutar. Güncellemeler otomatik olarak uygulanabilir veya kullanıcı onayı gerektirebilir. Güncelleme sonrasında Uygulamayı kullanmaya devam etmeniz, güncellenmiş koşulları kabul ettiğiniz anlamına gelir.
+Uygulamanın tasarımı, logosu, markası, arayüzü ve kaynak kodu Sugar Studio'ya aittir. Kullanıcı tarafından oluşturulan anı fotoğrafı, video ve Ses Stüdyosu kayıtlarının hakları kullanıcıda kalır. Kamu malı besteler, açık kaynaklı referans verileri (örn. DSÖ büyüme standartları) ve yapay zekâ destekli üretilmiş ses varlıkları üzerinde Sugar Studio münhasır telif tekeli iddia etmez.
 
 ---
 
-## 6. Fikri Mülkiyet
+## 4. Uygulama İçi Gönüllü Destek
 
-Uygulama ve içerdiği tüm materyaller (kaynak kodu, tasarım, grafikler, metinler, ses dosyaları dahil) Sugar Studio'in münhasır mülkiyetindedir ve telif hakkı, ticari marka ve diğer fikri mülkiyet yasaları ile korunmaktadır. Bu EULA kapsamında size verilen lisans, söz konusu hakların herhangi bir şekilde devredilmesi anlamına gelmez.
-
----
-
-## 7. Gizlilik
-
-Uygulamanın kişisel veri işleme pratikleri Gizlilik Politikamız kapsamında yönetilmektedir. Gizlilik Politikamız bu EULA'nın ayrılmaz bir parçasını oluşturur.
+Uygulamanın temel özellikleri ücretsizdir. İsteğe bağlı tek seferlik gönüllü destek paketleri Apple App Store veya Google Play Store üzerinden işlenir; otomatik yenilenen abonelik yoktur ve bir kullanıcı birden fazla kez destekte bulunabilir.
 
 ---
 
-## 8. Garanti Reddi
+## 5. Mağaza Koşulları
 
-Uygulama **"olduğu gibi"** ve **"mevcut haliyle"** sunulmaktadır. Sugar Studio, açık veya zımni hiçbir garanti vermez; buna uygulamanın kesintisiz, hatasız çalışacağına dair garantiler ve belirli bir amaca uygunluk garantileri dahildir.
-
----
-
-## 9. Sorumluluk Sınırlaması
-
-Yürürlükteki yasaların izin verdiği azami ölçüde Sugar Studio; veri kaybı, gelir kaybı veya Uygulamanın kullanımı ya da kullanılamamasından kaynaklanan dolaylı, arızi, özel veya sonuç olarak ortaya çıkan zararlardan sorumlu tutulamaz.
+- **Apple App Store:** Bu EULA yalnızca Sugar Studio ile sizin aranızda geçerlidir; Apple bu sözleşmenin tarafı değildir ve bakım/destek/ürün taleplerinden sorumlu tutulamaz.
+- **Google Play Store:** Google Play üzerinden indirilen sürümler için ilgili mağazanın zorunlu hizmet koşulları saklıdır.
 
 ---
 
-## 10. Fesih
+## 6. Fesih ve Değişiklikler
 
-Bu EULA, aşağıdaki durumlarda otomatik olarak sona erer:
-
-- Uygulamayı cihazınızdan kaldırmanız
-- Bu EULA'nın herhangi bir koşulunu ihlal etmeniz
-- Sugar Studio'in Uygulamayı sonlandırması
-
-Fesih durumunda Uygulamayı kullanma hakkınız derhal sona erer.
+Koşulların ihlali durumunda lisansınız tek taraflı olarak feshedilebilir. Sugar Studio bu EULA'yı "Son güncelleme" tarihi ve sürüm numarasını yenileyerek güncelleyebilir.
 
 ---
 
-## 11. Mağaza Koşulları
+## 7. Uygulanacak Hukuk ve Yetkili Yargı
 
-### 11.1 Apple App Store
-
-Bu EULA yalnızca Sugar Studio ile sizin aranızda geçerlidir; Apple bu sözleşmenin tarafı değildir. Apple, Uygulama veya bu EULA kapsamında herhangi bir yükümlülük üstlenmez. Uygulamaya ilişkin bakım, destek, garanti ve ürün iddiaları Sugar Studio'in sorumluluğundadır.
-
-### 11.2 Google Play Store
-
-Google Play üzerinden indirilen sürümler için Google Play Hizmet Koşulları da geçerlidir. Bu EULA ile Google Play Hizmet Koşulları arasında çelişki olması durumunda bu EULA'nın ilgili hükmü esas alınır.
+İşbu sözleşme Türkiye Cumhuriyeti hukukuna tabidir. Tüketici uyuşmazlıklarında 6502 sayılı Kanun kapsamında yerleşim yerinizdeki Tüketici Hakem Heyetleri ve Tüketici Mahkemeleri yetkilidir.
 
 ---
 
-## 12. Geçerli Hukuk
+## 8. İletişim
 
-Bu EULA, Türkiye Cumhuriyeti yasalarına tabidir.
-
----
-
-## 13. Değişiklikler
-
-Sugar Studio bu EULA'yı herhangi bir zamanda güncelleme hakkını saklı tutar. Değişiklikler bu sayfanın "Son güncelleme" tarihi güncellenerek duyurulur.
-
----
-
-## 14. Bize Ulaşın
-
-**E-posta:** sugar.studio.tr@gmail.com
+- **Geliştirici / Veri Sorumlusu:** [Veri Sorumlusu Ad Soyad / Ticaret Unvanı — eklenecek] (Sugar Studio)
+- **Adres:** [Açık Adres / Şehir — eklenecek]
+- **E-posta:** sugar.studio.tr@gmail.com
 
 </div>
 
 <div class="lang-en" markdown="1">
 
-# Kuzucuk — End User License Agreement (EULA)
+# Kuzucuk — End-User License Agreement (EULA)
 
-**Last updated:** April 3, 2026
+**Last updated:** December 27, 2026 · **Version 3.0**
 
-This End User License Agreement ("EULA") is a legal agreement between Sugar Studio ("Licensor", "we", "us") and the individual ("End User", "you") who downloads or uses the **Kuzucuk** mobile application ("App").
-
-By downloading, installing, or using the App, you agree to be bound by all terms of this EULA. If you do not agree to these terms, do not install or use the App.
+This EULA is a legal agreement between **Sugar Studio** and you, an individual aged **18 or older** ("End User"), downloading Kuzucuk via the Apple App Store and/or Google Play Store. By downloading the app, you agree to this EULA together with our [Terms of Service](/kuzucuk-policy/terms-of-service) and [Privacy Policy](/kuzucuk-policy/privacy-policy).
 
 ---
 
-## 1. Parties and Scope
+## 1. License Grant
 
-This agreement governs the use of the Kuzucuk mobile application distributed through the Apple App Store and/or Google Play Store. The App is available on iOS and Android platforms.
-
----
-
-## 2. License Grant
-
-Sugar Studio grants you a limited, non-exclusive, non-transferable, revocable license to:
-
-- Use the App on Apple or Android devices that you own or control.
-- This license is for personal, non-commercial use only.
-- This license does not grant you access to the App's source code, design elements, or underlying systems.
+Sugar Studio grants you a limited, non-exclusive, non-transferable, and revocable license for personal, non-commercial use.
 
 ---
 
-## 3. Restrictions
+## 2. Restrictions
 
-The following actions are strictly prohibited:
-
-- Copying, modifying, or creating derivative works of the App
-- Reverse engineering, attempting to access source code, or decompiling the App
-- Selling, renting, transferring, or sublicensing the App
-- Using the App for any commercial activity
-- Distributing malicious content or malware through the App
-- Attempting to circumvent the App's security mechanisms
+- Copying, distributing, or modifying the software.
+- Performing reverse engineering or attempting unauthorized access to source code.
+- Renting, sublicensing, or selling the application to third parties.
 
 ---
 
-## 4. In-App Purchases
+## 3. Intellectual Property & Content Rights
 
-The App may offer optional paid features ("Premium"). All purchases are processed through the relevant store (Apple App Store or Google Play) and are subject to that store's payment terms. Sugar Studio does not process or store your payment information.
-
----
-
-## 5. Updates
-
-Sugar Studio reserves the right to update, modify, or discontinue the App at any time. Updates may be applied automatically or may require user consent. Continuing to use the App after an update constitutes acceptance of the updated terms.
+The app's design, logo, brand, UI, and source code belong to Sugar Studio. Rights to user-created memory photos, videos, and Voice Studio recordings remain with the user. Sugar Studio claims no exclusive copyright over public-domain compositions, open reference data (e.g., WHO growth standards), or AI-generated audio assets.
 
 ---
 
-## 6. Intellectual Property
+## 4. Voluntary In-App Support
 
-The App and all materials it contains (including source code, design, graphics, text, and audio files) are the exclusive property of Sugar Studio and are protected by copyright, trademark, and other intellectual property laws. The license granted under this EULA does not constitute a transfer of any such rights.
-
----
-
-## 7. Privacy
-
-The App's personal data practices are governed by our Privacy Policy, which forms an integral part of this EULA.
+Core features are free. Optional one-time voluntary support packages are processed via Apple App Store or Google Play Store; there are no auto-renewing subscriptions, and a user may support multiple times.
 
 ---
 
-## 8. Disclaimer of Warranties
+## 5. App Store Terms
 
-The App is provided **"as is"** and **"as available"**. Sugar Studio makes no express or implied warranties, including warranties that the App will operate without interruption or error, or warranties of fitness for a particular purpose.
-
----
-
-## 9. Limitation of Liability
-
-To the maximum extent permitted by applicable law, Sugar Studio shall not be liable for any indirect, incidental, special, or consequential damages, including loss of data, loss of revenue, or damages arising from the use or inability to use the App.
+- **Apple App Store:** This EULA is solely between Sugar Studio and you; Apple is not a party and bears no maintenance, support, or product-claim responsibility.
+- **Google Play Store:** Mandatory Google Play Terms of Service remain applicable to versions downloaded via Google Play.
 
 ---
 
-## 10. Termination
+## 6. Termination & Changes
 
-This EULA terminates automatically if:
-
-- You uninstall the App from your device
-- You breach any term of this EULA
-- Sugar Studio discontinues the App
-
-Upon termination, your right to use the App ends immediately.
+Your license may be terminated if you fail to comply with these terms. Sugar Studio may update this EULA by revising the date and version number on this page.
 
 ---
 
-## 11. App Store Terms
+## 7. Governing Law & Jurisdiction
 
-### 11.1 Apple App Store
-
-This EULA is between Sugar Studio and you only; Apple is not a party to this agreement. Apple bears no obligation under this EULA or with respect to the App. Maintenance, support, warranties, and product claims relating to the App are the sole responsibility of Sugar Studio.
-
-### 11.2 Google Play Store
-
-For versions downloaded via Google Play, Google Play Terms of Service also apply. In the event of a conflict between this EULA and the Google Play Terms of Service, the relevant provision of this EULA shall prevail.
+This agreement is governed by the laws of the Republic of Türkiye. Consumer disputes fall under the jurisdiction of the Consumer Arbitration Committees and Consumer Courts at the consumer's place of residence under Law No. 6502.
 
 ---
 
-## 12. Governing Law
+## 8. Contact
 
-This EULA is governed by the laws of the Republic of Turkey.
-
----
-
-## 13. Changes
-
-Sugar Studio reserves the right to update this EULA at any time. Changes will be announced by updating the "Last updated" date on this page.
-
----
-
-## 14. Contact Us
-
-**Email:** sugar.studio.tr@gmail.com
+- **Developer / Data Controller:** [Data Controller Full Name / Legal Entity — TBD] (Sugar Studio)
+- **Address:** [Address / City — TBD]
+- **Email:** sugar.studio.tr@gmail.com
 
 </div>

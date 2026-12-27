@@ -1,149 +1,75 @@
 ---
 layout: default
-title: "Kullanıcı Sözleşmesi"
+title: "Kullanım Koşulları"
 permalink: /terms-of-service
 ---
 
 <div class="lang-tr" markdown="1">
 
-# Kuzucuk — Kullanıcı Sözleşmesi
+# Kuzucuk — Kullanım Koşulları
 
-**Son güncelleme:** 3 Nisan 2026
+**Son güncelleme:** 27 Aralık 2026 · **Sürüm 3.0**
 
-Bu Kullanıcı Sözleşmesi ("Sözleşme"), Sugar Studio ("biz", "bize", "bizim") tarafından geliştirilen **Kuzucuk** mobil uygulamasını ("Uygulama") kullanan bireyler ("Kullanıcı", "siz") arasındaki yasal ilişkiyi düzenler.
+> **Önemli Tıbbi Uyarı:** Kuzucuk bir **tıbbi cihaz değildir**. Uygulamadaki hiçbir içerik profesyonel tıbbi tavsiye, tanı veya tedavinin yerine geçemez. Bebeğinizin sağlığıyla ilgili tüm kararlar için daima çocuk hekiminize danışınız.
 
-Uygulamayı indirerek veya kullanarak bu Sözleşme'nin tüm koşullarını okuduğunuzu, anladığınızı ve kabul ettiğinizi beyan edersiniz.
-
-👉 [Standart Son Kullanıcı Lisans Sözleşmesi (EULA)'yı görüntüle](https://generalster.github.io/kuzucuk-policy/eula)
+Bu Kullanım Koşulları, **Sugar Studio** tarafından geliştirilen Kuzucuk mobil uygulamasının kullanım şartlarını belirler. Uygulamayı indirerek veya kullanarak bu koşulları; ayrıca ayrılmaz parçasını oluşturan [Gizlilik Politikası ve KVKK Aydınlatma Metni](/kuzucuk-policy/privacy-policy) ile [Son Kullanıcı Lisans Sözleşmesi (EULA)](/kuzucuk-policy/eula) hükümlerini kabul etmiş sayılırsınız.
 
 ---
 
-## 1. Hizmetin Tanımı
+## 1. Hizmet Kapsamı ve Yaş Sınırı
 
-Kuzucuk; ebeveynlerin ve bakıcıların bebeklerinin uyku, beslenme, büyüme ve gelişim süreçlerini takip etmelerine yardımcı olmak amacıyla tasarlanmış bir mobil uygulamadır. Uygulama şu özellikleri sunar:
+Kuzucuk; uyku takibi, beslenme günlükleri, aşı takvimi hatırlatıcıları, bebek dostu sakinleştirici sesler, anı albümü ve bebek telsizi gibi günlük bakım kolaylaştırıcı araçlar sunar. Hizmet "olduğu gibi" sunulmaktadır.
 
-- Uyku ve beslenme takibi
-- Büyüme ve gelişim grafikleri
-- Aşı takvimi hatırlatıcıları
-- Bebek telsizi (ses algılama)
-- Anı albümü
-- Akıllı bildirimler
+**Kullanıcı Uygunluğu (18+):** Kuzucuk yalnızca **18 yaş ve üzeri**, fiil ehliyetine sahip ebeveynler ve yetişkin yasal bakıcılar içindir. Uygulama doğrudan çocuklara yönelik değildir; 18 yaşından küçüklerin doğrudan profil oluşturması, veri girmesi veya satın alma yapması yasaktır.
 
 ---
 
-## 2. Kullanım Koşulları
+## 2. Kullanıcı Yükümlülükleri
 
-### 2.1 Uygunluk
-
-Bu Uygulamayı kullanmak için:
-- 18 yaşında veya daha büyük bir ebeveyn ya da yasal bakıcı olmanız, ya da
-- Bir ebeveyn veya yasal bakıcının gözetimi altında kullanmanız gerekmektedir.
-
-**Uygulama, 13 yaşın altındaki çocuklar tarafından doğrudan kullanılamaz.**
-
-### 2.2 Kabul Edilen Kullanım
-
-Uygulamayı yalnızca aşağıdaki amaçlarla kullanabilirsiniz:
-- Bebeğinizin/çocuğunuzun sağlık ve gelişim verilerini kişisel olarak takip etmek
-- Uygulama içindeki özellikleri yasal ve etik biçimde kullanmak
-
-### 2.3 Yasak Kullanım
-
-Aşağıdaki eylemler kesinlikle yasaktır:
-- Uygulamayı tersine mühendislik, kaynak koda erişim veya kopyalama amacıyla kullanmak
-- Uygulamayı ticari amaçla yeniden satmak veya lisanslamak
-- Uygulamayı herhangi bir yasa dışı faaliyette kullanmak
-- Uygulamanın güvenlik özelliklerini aşmaya çalışmak
+- **Cihaz Güvenliği:** Verileriniz kural olarak yalnızca cihazınızda saklandığı için (isteğe bağlı manuel JSON dışa aktarma ve iOS iCloud Drive yedekleri hariç) cihaz erişim güvenliğinden siz sorumlusunuz.
+- **Yedekleme:** Uygulama yerel öncelikli çalıştığından düzenli yedek almak kullanıcının sorumluluğundadır.
+- **Doğru Bilgi:** Takip ve hatırlatma özelliklerinin verimli çalışması için bilgilerin doğru girilmesi önerilir; girilen verilerin hukuka uygunluğundan ve bebek verisinin veli/vasi yetkisiyle işlendiğinden kullanıcı sorumludur.
+- **Hukuka Uygun Kullanım:** Uygulamayı kötüye kullanmamayı, tersine mühendislik veya yetkisiz müdahalede bulunmamayı kabul edersiniz.
 
 ---
 
-## 3. Veri Sorumluluğu
+## 3. Uygulama İçi Gönüllü Destek Satın Alımları
 
-### 3.1 Yerel Depolama
+Kuzucuk'un tüm temel özellikleri ücretsizdir. Gönüllü destek paketleri hiçbir temel özelliği açmaz veya kısıtlamaz; yalnızca geliştirme süreçlerine katkı ve isteğe bağlı Destekçi Rozeti sağlar. Satın almalar yalnızca **18 yaş ve üzeri** kullanıcılar tarafından Google Play Store veya Apple App Store üzerinden **tek seferlik gönüllü destek** olarak gerçekleştirilir. Otomatik yenilenen bir abonelik bulunmaz; ancak **bir kullanıcı dilerse birden fazla kez destekte bulunabilir**.
 
-Uygulamaya girdiğiniz tüm veriler yalnızca **cihazınızda yerel olarak saklanır**. Bu veriler Sugar Studio sunucularına iletilmez.
-
-### 3.2 Kullanıcı Sorumluluğu
-
-Aşağıdaki konularda yalnızca siz sorumlusunuz:
-- Cihazınızdaki verilerin güvenliği (cihaz parolası, biyometrik kilit vb.)
-- Uygulama verilerinin yedeklenmesi
-- Cihazınızın kaybolması veya çalınması durumundaki veri kaybı
-
-### 3.3 Tıbbi Sorumluluk Reddi
-
-Kuzucuk bir **tıbbi cihaz değildir** ve tıbbi tavsiye sunmaz. Uygulamadaki hiçbir içerik profesyonel tıbbi tavsiye, tanı veya tedavinin yerine geçemez. Bebeğinizin sağlığıyla ilgili tüm kararlar için daima nitelikli bir sağlık uzmanına danışınız.
+Mesafeli Sözleşmeler Yönetmeliği uyarınca dijital ortamda anında ifa edilen hizmetler ve tüketiciye anında teslim edilen gayrimaddi mallar (ör. destekçi rozeti) cayma hakkı istisnası kapsamındadır. Ödeme ve iade süreçleri ilgili uygulama mağazasının (Google Play / Apple App Store) kurallarına tabidir.
 
 ---
 
-## 4. Uygulama İçi Satın Almalar
+## 4. Fikri Mülkiyet ve Lisans
 
-### 4.1 Premium Özellikler
-
-Uygulama, ücretsiz temel özellikler ile isteğe bağlı ücretli premium özellikler sunmaktadır.
-
-### 4.2 Satın Alma İşlemi
-
-Tüm satın almalar **Google Play Store** üzerinden gerçekleştirilir. Ödeme bilgilerinize Sugar Studio erişemez.
-
-### 4.3 İade Politikası
-
-İade talepleri Google Play Store'un iade politikasına tabidir.
-
-### 4.4 Abonelik İptali
-
-Abonelik varsa Google Play hesabınız üzerinden iptal edebilirsiniz. İptal, mevcut fatura döneminin sonunda geçerli olur.
+Uygulamanın lisans hakları ve fikri mülkiyet rejimi, bu koşulların ayrılmaz parçası olan [Son Kullanıcı Lisans Sözleşmesi (EULA)](/kuzucuk-policy/eula) kapsamında düzenlenir.
 
 ---
 
-## 5. Fikri Mülkiyet
+## 5. Sorumluluk Sınırlaması
 
-### 5.1 Uygulama Mülkiyeti
-
-Kuzucuk uygulaması, kaynak kodu, tasarımı, logosu ve içeriği dahil tüm fikri mülkiyet hakları Sugar Studio'e aittir.
-
-### 5.2 Kullanım Lisansı
-
-Bu Sözleşme'yi kabul ederek; Uygulamayı yalnızca kişisel ve ticari olmayan amaçlarla kullanmanız için size sınırlı, münhasır olmayan, devredilemez bir lisans verilmektedir.
+Yürürlükteki mevzuatın izin verdiği azami ölçüde (kast ve ağır kusur halleri hariç olmak üzere), Sugar Studio; uygulamanın kullanımından veya kullanılamamasından doğabilecek veri kaybı, dolaylı zararlar veya cihaz arızalarından sorumlu tutulamaz.
 
 ---
 
-## 6. Sorumluluk Sınırlaması
+## 6. Değişiklikler ve Bölünebilirlik
 
-### 6.1 Garantisiz Hizmet
-
-Uygulama **"olduğu gibi"** sunulmaktadır. Sugar Studio, açık veya zımni hiçbir garanti vermez.
-
-### 6.2 Sorumluluk Reddi
-
-Sugar Studio, aşağıdaki durumlardan kaynaklanan zararlardan sorumlu tutulamaz:
-- Uygulama kullanımından veya kullanılamamasından doğan zararlar
-- Veri kaybı veya bozulması
-- Uygulama verilerine dayanılarak alınan kararlardan doğan sonuçlar
+Sugar Studio bu koşulları güncelleyebilir; güncellemeler bu sayfada "Son güncelleme" tarihi ve sürüm numarası yenilenerek yayınlanır. Herhangi bir hükmün geçersiz sayılması, kalan hükümlerin geçerliliğini etkilemez.
 
 ---
 
-## 7. Değişiklikler
+## 7. Uygulanacak Hukuk ve Yetkili Yargı
 
-Sugar Studio, bu Sözleşme'yi herhangi bir zamanda güncelleme hakkını saklı tutar. Değişiklikler bu sayfanın üstündeki "Son güncelleme" tarihi değiştirilerek duyurulur.
-
----
-
-## 8. Geçerli Hukuk
-
-Bu Sözleşme, Türkiye Cumhuriyeti yasalarına tabidir.
+İşbu Kullanım Koşulları Türkiye Cumhuriyeti hukukuna tabidir. Tüketici işlemlerinden doğabilecek uyuşmazlıklarda, 6502 sayılı Tüketicinin Korunması Hakkında Kanun kapsamında tüketicinin yerleşim yerindeki Tüketici Hakem Heyetleri ve Tüketici Mahkemeleri yetkilidir.
 
 ---
 
-## 9. Bölünebilirlik
+## 8. İletişim
 
-Bu Sözleşme'nin herhangi bir hükmünün geçersiz olduğu tespit edilirse, geri kalan hükümler tam olarak yürürlükte kalmaya devam eder.
-
----
-
-## 10. Bize Ulaşın
-
-**E-posta:** sugar.studio.tr@gmail.com
+- **Geliştirici / Veri Sorumlusu:** [Veri Sorumlusu Ad Soyad / Ticaret Unvanı — eklenecek] (Sugar Studio)
+- **Adres:** [Açık Adres / Şehir — eklenecek]
+- **E-posta:** sugar.studio.tr@gmail.com
 
 </div>
 
@@ -151,141 +77,67 @@ Bu Sözleşme'nin herhangi bir hükmünün geçersiz olduğu tespit edilirse, ge
 
 # Kuzucuk — Terms of Service
 
-**Last updated:** April 3, 2026
+**Last updated:** December 27, 2026 · **Version 3.0**
 
-These Terms of Service ("Terms") govern the legal relationship between Sugar Studio ("we", "us", "our") and individuals ("User", "you") who use the **Kuzucuk** mobile application ("App").
+> **Medical Disclaimer:** Kuzucuk is **NOT a medical device**. No content in the app substitutes professional medical advice, diagnosis, or treatment. Always consult your pediatrician regarding your baby's health.
 
-By downloading or using the App, you declare that you have read, understood, and accepted all of these Terms.
-
-👉 [View the Standard End User License Agreement (EULA)](https://generalster.github.io/kuzucuk-policy/eula)
+These Terms govern the use of the Kuzucuk mobile application developed by **Sugar Studio**. By downloading or using the app, you agree to these Terms as well as our [Privacy Policy & Data Protection Notice](/kuzucuk-policy/privacy-policy) and [End-User License Agreement (EULA)](/kuzucuk-policy/eula).
 
 ---
 
-## 1. Description of Service
+## 1. Scope of Service & Age Eligibility
 
-Kuzucuk is a mobile application designed to help parents and caregivers track their baby's sleep, feeding, growth, and development. The app offers:
+Kuzucuk provides daily care tools such as sleep tracking, feeding logs, vaccination schedule reminders, baby-friendly soothing sounds, memory album, and baby monitor features. The service is provided on an "as-is" basis.
 
-- Sleep and feeding tracking
-- Growth and development charts
-- Vaccination schedule reminders
-- Baby monitor (sound detection)
-- Memory album
-- Smart notifications
+**Eligibility (18+):** Kuzucuk is intended exclusively for parents and adult legal caregivers aged **18 years or older**. The app is not directed at children; individuals under 18 are prohibited from directly creating profiles, entering data, or making purchases.
 
 ---
 
-## 2. Terms of Use
+## 2. User Obligations
 
-### 2.1 Eligibility
-
-To use this App you must be:
-- A parent or legal guardian aged 18 or older, or
-- Using the app under the supervision of a parent or legal guardian.
-
-**The App may not be used directly by children under 13.**
-
-### 2.2 Acceptable Use
-
-You may use the App only for the following purposes:
-- Personally tracking your baby's/child's health and development data
-- Using the app's features in a lawful and ethical manner
-
-### 2.3 Prohibited Use
-
-The following actions are strictly prohibited:
-- Using the App for reverse engineering, accessing source code, or copying
-- Reselling or licensing the App for commercial purposes
-- Using the App for any illegal activity
-- Attempting to bypass the App's security features
+- **Device Security:** Since your data is stored locally on your device by default (excluding user-initiated JSON exports and iOS iCloud Drive backups), you are responsible for securing device access.
+- **Backups:** Because the app operates offline-first, keeping regular backups is your responsibility.
+- **Accurate Information:** Accurate entries are recommended for reliable tracking; you confirm that any baby data entered is provided with lawful parental/guardian authority.
+- **Lawful Use:** You agree not to misuse the app, perform reverse engineering, or attempt unauthorized modification.
 
 ---
 
-## 3. Data Responsibility
+## 3. Voluntary In-App Support Purchases
 
-### 3.1 Local Storage
+All core features of Kuzucuk are free. Voluntary support packages do not unlock or restrict any core feature; they provide only a voluntary contribution and an optional Supporter Badge. Purchases may be made only by users aged **18 or older** as **one-time voluntary support** via Google Play or Apple App Store. There are no auto-renewing subscriptions; however, **a user may choose to support multiple times**.
 
-All data you enter into the App is stored **locally on your device only**. This data is not transmitted to Sugar Studio servers.
-
-### 3.2 User Responsibility
-
-You are solely responsible for:
-- The security of data on your device (device password, biometric lock, etc.)
-- Backing up app data
-- Data loss in the event your device is lost or stolen
-
-### 3.3 Medical Disclaimer
-
-Kuzucuk is **not a medical device** and does not provide medical advice. No content in the App can replace professional medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional for all decisions regarding your baby's health.
+Pursuant to applicable distance-selling regulations, immediately performed digital services and intangible items (e.g., supporter badge) are exempt from statutory withdrawal rights. Payments and refunds are subject to the policies of Google Play or Apple App Store.
 
 ---
 
-## 4. In-App Purchases
+## 4. Intellectual Property & License
 
-### 4.1 Premium Features
-
-The App offers free basic features as well as optional paid premium features.
-
-### 4.2 Purchase Process
-
-All purchases are made through the **Google Play Store**. Sugar Studio does not have access to your payment information.
-
-### 4.3 Refund Policy
-
-Refund requests are subject to Google Play Store's refund policy.
-
-### 4.4 Subscription Cancellation
-
-Subscriptions (if any) can be cancelled through your Google Play account. Cancellation takes effect at the end of the current billing period.
+Software licensing and intellectual property rights are governed by the [End-User License Agreement (EULA)](/kuzucuk-policy/eula), which forms an integral part of these Terms.
 
 ---
 
-## 5. Intellectual Property
+## 5. Limitation of Liability
 
-### 5.1 App Ownership
-
-All intellectual property rights in the Kuzucuk app, including its source code, design, logo, and content, belong to Sugar Studio.
-
-### 5.2 License
-
-By accepting these Terms, you are granted a limited, non-exclusive, non-transferable license to use the App for personal, non-commercial purposes only.
+To the maximum extent permitted by applicable law (excluding gross negligence and willful misconduct), Sugar Studio shall not be liable for any data loss, incidental damages, or device malfunctions arising from the use or inability to use the application.
 
 ---
 
-## 6. Limitation of Liability
+## 6. Changes & Severability
 
-### 6.1 No Warranty
-
-The App is provided **"as is"**. Sugar Studio makes no express or implied warranties.
-
-### 6.2 Disclaimer
-
-Sugar Studio is not liable for damages arising from:
-- Use of or inability to use the App
-- Data loss or corruption
-- Consequences of decisions made based on App data
+Sugar Studio may update these Terms from time to time by updating the date and version on this page. If any provision is held invalid, the remaining provisions remain in full force.
 
 ---
 
-## 7. Changes
+## 7. Governing Law & Jurisdiction
 
-Sugar Studio reserves the right to update these Terms at any time. Changes are announced by updating the "Last updated" date at the top of this page.
-
----
-
-## 8. Governing Law
-
-These Terms are governed by the laws of the Republic of Turkey.
+These Terms are governed by the laws of the Republic of Türkiye. Consumer disputes fall under the jurisdiction of the Consumer Arbitration Committees and Consumer Courts at the consumer's place of residence under Law No. 6502.
 
 ---
 
-## 9. Severability
+## 8. Contact
 
-If any provision of these Terms is found to be invalid, the remaining provisions continue in full force and effect.
-
----
-
-## 10. Contact Us
-
-**Email:** sugar.studio.tr@gmail.com
+- **Developer / Data Controller:** [Data Controller Full Name / Legal Entity — TBD] (Sugar Studio)
+- **Address:** [Address / City — TBD]
+- **Email:** sugar.studio.tr@gmail.com
 
 </div>

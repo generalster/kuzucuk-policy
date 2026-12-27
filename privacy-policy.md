@@ -1,237 +1,209 @@
 ---
 layout: default
-title: "Gizlilik Politikası"
+title: "Gizlilik Politikası ve KVKK Aydınlatma Metni"
 permalink: /privacy-policy
 ---
 
 <div class="lang-tr" markdown="1">
 
-# Kuzucuk — Gizlilik Politikası
+# Kuzucuk — Gizlilik Politikası ve KVKK Aydınlatma Metni
 
-**Son güncelleme:** 26 Aralık 2026
+**Son güncelleme:** 27 Aralık 2026 · **Sürüm 3.0**
 
-**Sugar Studio** tarafından geliştirilen **Kuzucuk** uygulaması, isteğe bağlı gönüllü destek (uygulama içi satın alma) seçenekleri sunan ücretsiz bir hizmettir. Bu sayfa; Hizmetimizi kullanmaya karar veren ziyaretçileri, kişisel bilgilerin toplanması, kullanılması ve ifşa edilmesiyle ilgili politikalarımız hakkında bilgilendirmek amacıyla hazırlanmıştır.
-
----
-
-## Bilgi Toplama ve Kullanımı
-
-Kuzucuk "Yerel Öncelikli" (Offline-First) bir uygulamadır. Bebek adı, doğum tarihi ve sağlıkla ilgili kayıtlar (uyku, beslenme, bez, büyüme, aşı, ateş, vitamin) **yalnızca cihazınızda yerel olarak saklanır** ve geliştirici sunucularına iletilmez.
-
-Uygulama kararlılığını ve deneyimini iyileştirmek amacıyla yalnızca sınırlı anonim teşhis/kullanım verileri, isteğe bağlı gönüllü destek satın alımı kayıtları ve sizin kendi isteğinizle gönderdiğiniz geri bildirim formları ilgili üçüncü taraf hizmetler üzerinden işlenebilir.
+**Sugar Studio** tarafından geliştirilen **Kuzucuk**, 18 yaş ve üzeri ebeveynler ile yetişkin yasal bakıcılar için tasarlanmış, yerel öncelikli (offline-first) bir bebek takip uygulamasıdır. İşbu Gizlilik Politikası ve 6698 sayılı Kişisel Verilerin Korunması Kanunu (KVKK) m.10 kapsamındaki Aydınlatma Metni, verilerinizin nasıl işlendiğini açıklar. Kullanım ayrıca [Kullanım Koşulları](/kuzucuk-policy/terms-of-service) ve [EULA](/kuzucuk-policy/eula) hükümlerine tabidir.
 
 ---
 
-## Cihazınızda Saklanan Veriler
+## 1. Veri Sorumlusu
 
-Kuzucuk, aşağıdaki verileri cihazınızda güvenli bir yerel veritabanı aracılığıyla saklar:
+- **Veri Sorumlusu:** [Veri Sorumlusu Ad Soyad / Ticaret Unvanı — eklenecek] (Sugar Studio)
+- **Adres:** [Açık Adres / Şehir — eklenecek]
+- **E-posta:** sugar.studio.tr@gmail.com
+
+---
+
+## 2. İşlenen Veriler, Özel Nitelikli Veriler ve Yerel Depolama
+
+Aşağıdaki veriler KVKK m.6 kapsamında **özel nitelikli kişisel veri (sağlık verisi)** içerebilir. Tamamı **yalnızca cihazınızda yerel olarak** (Room veritabanı ve korumalı uygulama tercihleri) saklanır, Android otomatik bulut yedeğine (Google Drive) dahil edilmez ve geliştirici sunucularına aktarılmaz. Kullanıcının kendi isteğiyle başlattığı manuel JSON dışa aktarma ve iOS iCloud Drive yedekleri bu kuralın istisnasıdır ve kullanıcının kendi seçtiği konumda/hesapta tutulur.
 
 | Veri Türü | Amaç |
 |-----------|------|
 | Bebek profili (ad, doğum tarihi, cinsiyet) | Kişiselleştirme ve takip |
 | Uyku oturumları (başlangıç/bitiş saatleri, süre) | Uyku düzeni analizi |
-| Beslenme, bez, ateş ve vitamin kayıtları | Günlük bakım takibi |
+| Beslenme, bez, ateş, ilaç/takviye ve vitamin kayıtları | Günlük bakım takibi |
 | Büyüme ölçümleri (ağırlık, boy, baş çevresi) | Büyüme grafiği ve analizler |
 | Aşı ve doktor kontrol kayıtları | Takvim ve hatırlatıcı takibi |
 | Fotoğraf/video anıları ve Ses Stüdyosu kayıtları | Kişisel bebek albümü ve ninni/ses oynatma |
 | Uygulama tercihleri ve ayarları | Uygulama kişiselleştirme |
 
-Bu veriler **cihazınızda tutulur** ve reklam veya satış amacıyla hiçbir üçüncü tarafla paylaşılmaz.
+---
+
+## 3. Sınırlı Üçüncü Taraf Hizmetler, Toplama Yöntemi ve Hukuki Sebepler
+
+Veriler; uygulama içi formlar, kullanıcının gönüllü girişi, cihazın izin verilen donanım arayüzleri ve (yalnızca açık rıza halinde) teşhis SDK'sı aracılığıyla elektronik ortamda işlenir. Tüm harici aktarımlar HTTPS/TLS ile şifrelidir; veriler reklam veya satış amacıyla paylaşılmaz:
+
+1. **Firebase Crashlytics & Firebase Analytics (Google LLC):** Varsayılan olarak **kapalıdır**. Yalnızca ilk açılışta veya Ayarlar ekranından *isteğe bağlı açık rıza* (KVKK m.5/1 ve m.9) vermeniz halinde anonimleştirilmiş çökme raporları ve temel kullanım sinyalleri işlenir. Rızanızı dilediğiniz an Ayarlar ekranından geri alabilirsiniz. Android sürümünde reklam kimliği (`AD_ID`) kaldırılmıştır ve kişiselleştirilmiş reklam gösterilmez.
+2. **İletişim ve Görüş Formu (Formspree Inc.):** "Görüş ve Öneriler" formunu kendi isteğinizle gönderdiğinizde mesajınız, e-posta adresiniz ve (seçtiyseniz) temel cihaz/sürüm özetiniz destek talebinize yanıt verebilmek amacıyla (KVKK m.5/2-c ve m.5/2-f) Formspree üzerinden bize iletilir.
+3. **Tek Seferlik Gönüllü Destek Satın Alımları (Google Play Billing / Apple StoreKit):** İsteğe bağlı gönüllü destek paketleri (*Bir Kahve Ismarla*, *Geliştirme Desteği*, *Altın Ebeveyn Desteği*) ilgili mağaza tarafından işlenir (KVKK m.5/2-c); kart/ödeme bilgilerinizi görmüyor veya saklamıyoruz. Otomatik yenilenen abonelik yoktur.
+4. **Manuel Yedekleme Seçenekleri:** Kendi isteğinizle oluşturduğunuz JSON yedekleri seçtiğiniz konuma kaydedilir; iOS üzerinde manuel iCloud Drive yedeği başlatırsanız yedek dosyası Apple Inc. altyapısındaki kendi iCloud hesabınızda saklanır.
 
 ---
 
-## Mikrofon Erişimi
+## 4. Yurt Dışına Veri Aktarımı (KVKK m.9)
 
-Kuzucuk, bebek telsizi (ağlama algılama) ve **Ses Stüdyosu** özellikleri için cihazınızın **mikrofonuna** erişim talep eder.
-- **Bebek Telsizi:** Ses, cihazınızda gerçek zamanlı analiz edilir; **kaydedilmez veya harici olarak iletilmez**.
-- **Ses Stüdyosu:** Yalnızca sizin açıkça kaydettiğiniz ninni/"şış" sesleri cihazınızın özel uygulama depolama alanında yerel `.m4a` dosyası olarak saklanır; harici sunucuya gönderilmez.
+Bebek profili ve sağlık kayıtlarınız geliştirici tarafından yurt dışına aktarılmaz. Yalnızca aşağıdaki sınırlı hallerde yurt dışındaki altyapılara aktarım gerçekleşebilir:
 
----
-
-## Medya / Fotoğraf Erişimi
-
-Kuzucuk, Anılar bölümüne fotoğraf ve video ekleyebilmeniz için cihazınızın **fotoğraf galerisine** (`READ_MEDIA_IMAGES`) erişim talep eder. Seçilen medya, uygulamanın özel depolama alanında yerel olarak saklanır.
+- **Firebase Crashlytics & Analytics (Google LLC):** Yalnızca isteğe bağlı açık rızanız mevcutsa hata/performans teşhis sinyalleri.
+- **Formspree Inc.:** Yalnızca sizin gönderdiğiniz geri bildirim mesajı, e-posta adresi ve (seçtiyseniz) cihaz özeti.
+- **Google Play / Apple App Store:** Gönüllü destek satın alma işlemleri (ilgili mağazanın gizlilik politikası kapsamında).
+- **iCloud Drive (Apple Inc.):** Yalnızca iOS kullanıcısının manuel olarak iCloud yedeği almayı tercih etmesi halinde yedek dosyası.
 
 ---
 
-## Bildirimler
+## 5. Donanım İzinleri, Arka Plan Hizmetleri ve Saklama Süresi
 
-Uygulama; beslenme/uyku pencereleri, aşı/kontrol tarihleri ve bakım hatırlatıcıları için **yerel bildirimler** kullanır.
-
----
-
-## Uygulama İçi Satın Almalar
-
-Kuzucuk, geliştirici ekibe isteğe bağlı gönüllü destek paketleri (*Bir Kahve Ismarla*, *Geliştirme Desteği*, *Altın Ebeveyn Desteği*) sunar. Satın almalar **Google Play Billing** (Android) ve **Apple StoreKit** (iOS) tarafından güvenli biçimde işlenir. Kart veya ödeme bilgilerinizi toplamıyor veya saklamıyoruz.
+- **Mikrofon:** (1) *Bebek Telsizi* ses düzeyini cihazda gerçek zamanlı analiz eder, **kaydetmez ve dışarı iletmez**; (2) *Ses Stüdyosu* yalnızca sizin kaydettiğiniz ninni/pışpış kliplerini cihazın özel uygulama klasöründe yerel `.m4a` dosyası olarak saklar.
+- **Kamera ve Galeri (Sistem Seçici):** Yalnızca "Anılar" bölümüne veya profile seçtiğiniz fotoğraf/videolar için kullanılır ve dosyalar özel yerel depolamada tutulur. Android sürümünde geniş galeri tarama izni (`READ_MEDIA_IMAGES`) talep edilmez.
+- **Bildirimler ve Arka Plan Hizmetleri:** Beslenme/uyku pencereleri ve aşı hatırlatıcıları için yerel bildirimler; telsiz, canlı sayaç ve arka plan ses oynatma için Android Ön Plan Hizmetleri (`MICROPHONE`, `DATA_SYNC`, `MEDIA_PLAYBACK`) kullanılır.
+- **Saklama Süresi:** Yerel veriler siz silene veya uygulamayı kaldırana kadar cihazda kalır. İletişim formu kayıtları talep sonuçlanıp makul arşiv süresi dolduğunda veya silme talebiniz üzerine silinir. Firebase kayıtları Google'ın varsayılan saklama süresine tabidir.
 
 ---
 
-## Arka Plan Hizmetleri
+## 6. Yaş Sınırı ve Çocukların Gizliliği
 
-Bebek telsizi, canlı uyku/beslenme sayacı ve arka plan kolik sesi oynatma özelliklerini sağlamak için uygulama, Android'in Ön Plan Hizmeti (Foreground Service) API'sini kullanır (`DATA_SYNC`, `MEDIA_PLAYBACK`, `MICROPHONE`).
-
----
-
-## Günlük Veriler ve Üçüncü Taraf Hizmetler
-
-Kuzucuk, aşağıdaki sınırlı üçüncü taraf hizmetleri kullanır. Tüm veri aktarımları şifreli (HTTPS/TLS) olarak gerçekleştirilir ve veriler reklam veya satış amacıyla **paylaşılmaz**:
-
-1. **Firebase Crashlytics & Firebase Analytics (Google):** Uygulama çökmelerini teşhis etmek ve kararlılığı artırmak amacıyla anonim kilitlenme günlükleri, teşhis verileri ve temel uygulama etkileşim metrikleri toplanabilir. Reklam kimliği (`AD_ID`) izni kullanılmamaktadır.
-2. **Google Play Billing / Apple StoreKit:** İsteğe bağlı gönüllü destek satın alımlarının doğrulanması ve satın alma geçmişi yönetimi için kullanılır.
-3. **Formspree:** Yalnızca siz uygulama içi **Bize Ulaşın / Geri Bildirim** formunu doldurup gönderdiğinizde, yazdığınız mesaj ve isteğe bağlı e-posta adresiniz destek talebinize yanıt verebilmemiz amacıyla Formspree üzerinden bize iletilir.
+Kuzucuk yalnızca **18 yaş ve üzeri** ebeveynler ve yetişkin yasal bakıcılar için tasarlanmıştır. Uygulama doğrudan çocuklara yönelik değildir; 18 yaşından küçüklerin doğrudan profil oluşturması veya veri girmesi öngörülmemektedir. Bebeklere ilişkin bilgiler yalnızca veli veya yasal vasi sıfatındaki yetişkin kullanıcı tarafından girilmelidir.
 
 ---
 
-## Güvenlik
+## 7. Veri Silme ve İmha {#veri-silme}
 
-Güveninize değer veriyoruz. Uygulama verileri cihazınızda yerel veritabanı (Room) ve güvenli anahtar deposu kullanılarak korunur. Harici iletimlerde aktarım sırasında şifreleme (TLS/HTTPS) uygulanır.
-
----
-
-## Çocukların Gizliliği
-
-Kuzucuk, **18 yaş ve üzeri ebeveynler ve bakıcılar** için tasarlanmıştır. Uygulama, **13 yaşın altındaki çocuklardan** bilerek kişisel olarak tanımlanabilir bilgi toplamaz.
+1. **Uygulama İçi Sıfırlama:** **Ayarlar → Veri Yedekleme ve Aktarım → "Tüm Verileri Sıfırla"** seçeneğiyle tüm yerel profilleri, takip kayıtlarını, anı medyalarını, ses kayıtlarını, yerel yedekleri ve tercihleri kalıcı olarak silebilirsiniz. Bu işlem Android'de aktif oturumdaki hata/analitik veri toplamayı da derhal kapatır.
+2. **Uygulamayı Kaldırma:** Uygulama cihazdan kaldırıldığında yerel veritabanı ve özel medya klasörleri işletim sistemi tarafından silinir.
+3. **İstisna (Harici Yedekler ve İletişim Kayıtları):** Manuel JSON yedekleri ve iOS iCloud Drive yedekleri (`kuzucuk_backup.db`) uygulama kaldırılsa dahi kendi hesabınızda kalır ve tarafınızca yönetilir. İletişim formu üzerinden paylaştığınız mesaj/e-posta kayıtlarının silinmesi için **`sugar.studio.tr@gmail.com`** adresine yazabilirsiniz.
 
 ---
 
-## Veri Silme {#veri-silme}
+## 8. KVKK Kapsamındaki Haklarınız (m.11) ve Başvuru Usulü
 
-**Kuzucuk (Sugar Studio)** uygulamasında kullanıcı hesabı oluşturulmaz. Verileriniz üzerinde tam kontrole sahipsiniz ve aşağıdaki adımlarla verilerinizi dilediğiniz zaman silebilirsiniz:
+6698 sayılı KVKK m.11 uyarınca veri sorumlusuna başvurarak:
 
-1. **Uygulama içi silme:** **Ayarlar → Tüm Verileri Sıfırla** seçeneğini kullanarak cihazınızdaki tüm bebek profillerini, takip kayıtlarını, ses kayıtlarını, anıları ve tercihleri anında ve kalıcı olarak silebilirsiniz.
-2. **Uygulamayı kaldırma:** Kuzucuk uygulamasını cihazınızdan kaldırdığınızda tüm yerel veritabanı ve uygulama içi medya dosyaları cihazınızdan silinir.
-3. **Geri bildirim mesajı silme talebi:** Gönüllü olarak gönderdiğiniz bir iletişim/geri bildirim mesajının veya e-posta adresinizin silinmesini istiyorsanız **`sugar.studio.tr@gmail.com`** adresine konu satırına **"Kuzucuk Veri Silme Talebi"** yazarak e-posta gönderebilirsiniz; talebiniz en geç 30 gün içinde işleme alınır.
+- Kişisel verilerinizin işlenip işlenmediğini öğrenme ve işlenmişse bilgi talep etme,
+- İşlenme amacını ve amacına uygun kullanılıp kullanılmadığını öğrenme,
+- Yurt içinde veya yurt dışında aktarıldığı üçüncü kişileri bilme,
+- Eksik veya yanlış işlenmişse düzeltilmesini isteme,
+- KVKK m.7 çerçevesinde silinmesini veya yok edilmesini isteme,
+- Düzeltme/silme işlemlerinin aktarıldığı üçüncü kişilere bildirilmesini isteme,
+- Münhasıran otomatik sistemlerle analiz edilmesi suretiyle aleyhinize bir sonucun ortaya çıkmasına itiraz etme,
+- Kanuna aykırı işleme sebebiyle zarara uğramanız halinde zararın giderilmesini talep etme
 
-**Silinen ve saklanan veriler:**
-- **Silinenler:** Tüm yerel bebek/takip/anı/ses kayıtları (anında) ve e-posta ile talep ettiğiniz geri bildirim/iletişim kayıtları (en geç 30 gün içinde).
-- **Saklanan/Otomatik temizlenenler:** Firebase Crashlytics/Analytics anonim teşhis ve kilitlenme kayıtları kişisel kimlik içermez ve Firebase saklama politikası uyarınca otomatik olarak temizlenir. Yasal muhasebe kapsamındaki mağaza satın alma kayıtları Google Play / Apple tarafından yönetilir.
-
----
-
-## Bu Gizlilik Politikasındaki Değişiklikler
-
-Gizlilik Politikamızı zaman zaman güncelleyebiliriz. Değişiklikler bu sayfanın üstündeki "Son güncelleme" tarihi güncellenerek duyurulacaktır.
+haklarına sahipsiniz. Başvurularınızı **`sugar.studio.tr@gmail.com`** adresine iletebilirsiniz; talepleriniz en geç **30 gün** içinde ücretsiz olarak sonuçlandırılır.
 
 ---
 
-## Bize Ulaşın
+## 9. Politika Değişiklikleri
 
-**E-posta:** sugar.studio.tr@gmail.com
+Bu politika gerektiğinde güncellenebilir. Güncel sürüm bu sayfada "Son güncelleme" tarihi ve sürüm numarası ile yayınlanır.
 
 </div>
 
 <div class="lang-en" markdown="1">
 
-# Kuzucuk — Privacy Policy
+# Kuzucuk — Privacy Policy & Data Protection Notice
 
-**Last updated:** December 26, 2026
+**Last updated:** December 27, 2026 · **Version 3.0**
 
-**Kuzucuk**, developed by **Sugar Studio**, is a free service with optional voluntary supporter in-app purchases. This page informs visitors about our policies regarding the collection, use, and disclosure of personal information for those who decide to use our Service.
-
----
-
-## Information Collection and Use
-
-Kuzucuk is an offline-first app. Baby names, birth dates, and care records (sleep, feeding, diaper, growth, vaccination, fever, vitamins) are **stored locally on your device only** and are not transmitted to developer servers.
-
-To maintain app stability and respond to user-initiated support requests, limited anonymous diagnostics/usage metrics, optional purchase history, and optional feedback form submissions may be processed via the third-party services listed below.
+**Kuzucuk**, developed by **Sugar Studio**, is an offline-first baby tracking app designed for parents and adult legal caregivers aged 18 or older. This notice explains how personal data is processed under Turkish Law No. 6698 (KVKK) and general privacy principles. Use is also governed by our [Terms of Service](/kuzucuk-policy/terms-of-service) and [EULA](/kuzucuk-policy/eula).
 
 ---
 
-## Data Stored on Your Device
+## 1. Data Controller
 
-Kuzucuk stores the following data on your device through a secure local database:
+- **Data Controller:** [Data Controller Full Name / Legal Entity — TBD] (Sugar Studio)
+- **Address:** [Address / City — TBD]
+- **Email:** sugar.studio.tr@gmail.com
+
+---
+
+## 2. Data Processed, Special Category Data & Local Storage
+
+The data below may contain **special category (health) personal data** under KVKK Art. 6. All such records are **stored solely locally on your device** (Room database and protected preferences), excluded from automatic Android cloud backups (Google Drive), and never transmitted to developer servers. The only exception is manual JSON exports or manual iOS iCloud Drive backups initiated by you and kept in your own storage/account.
 
 | Data Type | Purpose |
 |-----------|---------|
 | Baby profile (name, birth date, gender) | Personalization and tracking |
 | Sleep sessions (start/end times, duration) | Sleep pattern analysis |
-| Feeding, diaper, fever, and vitamin records | Daily care tracking |
+| Feeding, diaper, fever, medication/supplement, and vitamin records | Daily care tracking |
 | Growth measurements (weight, height, head circumference) | Growth chart and analytics |
 | Vaccine and checkup records | Schedule and reminder tracking |
 | Photo/video memories and Voice Studio recordings | Personal baby album and audio playback |
 | App preferences and settings | App personalization |
 
-This data **stays on your device** and is never shared for advertising or sold to third parties.
+---
+
+## 3. Limited Third-Party Services, Collection Method & Legal Basis
+
+Data is processed electronically via in-app forms, voluntary user input, permitted device hardware APIs, and (only upon opt-in) diagnostic SDKs. All external transfers are encrypted via HTTPS/TLS; data is never shared for advertising or sold:
+
+1. **Firebase Crashlytics & Firebase Analytics (Google LLC):** **Disabled by default.** Only if you grant *opt-in consent* (KVKK Art. 5/1 & Art. 9) during onboarding or in Settings are anonymous crash logs and basic usage signals processed. You may withdraw consent anytime in Settings. Advertising ID (`AD_ID`) is removed on Android and no personalized ads are served.
+2. **Contact & Feedback Form (Formspree Inc.):** When you voluntarily submit the feedback form, your message, email address, and optional device/version summary are delivered to us via Formspree solely to respond (KVKK Art. 5/2-c & 5/2-f).
+3. **One-Time Voluntary Support Purchases (Google Play Billing / Apple StoreKit):** Optional voluntary supporter tip packages (*Buy a Coffee*, *Development Support*, *Golden Parent Support*) are processed by the respective store (KVKK Art. 5/2-c); card/payment details are never seen or stored by Kuzucuk. There are no auto-renewing subscriptions.
+4. **Manual Backups:** User-initiated JSON exports are saved to your chosen location; manual iOS iCloud Drive backups are stored solely in your Apple iCloud account.
 
 ---
 
-## Microphone Access
+## 4. International Data Transfers (KVKK Art. 9)
 
-Kuzucuk requests access to your device's **microphone** for the baby monitor (cry detection) and **Voice Studio** features.
-- **Baby Monitor:** Audio is analyzed in real time on your device and is **never recorded or transmitted externally**.
-- **Voice Studio:** Only lullaby/"shush" clips you explicitly record are saved locally as `.m4a` files inside the app's private storage; they are never uploaded.
+Baby profiles and health records are never transferred abroad by the developer. Data may be processed on servers outside Türkiye solely in these limited cases:
 
----
-
-## Media / Photo Access
-
-Kuzucuk requests access to your device's **photo gallery** (`READ_MEDIA_IMAGES`) so you can add photos and videos to the Memories section. Selected media is stored locally in the app's private storage.
+- **Firebase Crashlytics & Analytics (Google LLC):** Only if you grant optional opt-in consent for diagnostics.
+- **Formspree Inc.:** Only when you voluntarily submit the feedback form (message, email, optional device summary).
+- **Google Play / Apple App Store:** Voluntary support purchases (governed by each store's privacy policy).
+- **iCloud Drive (Apple Inc.):** Only if an iOS user manually creates an iCloud backup.
 
 ---
 
-## Notifications
+## 5. Hardware Permissions, Background Services & Retention
 
-The app uses **local notifications** for feeding/sleep windows, vaccination/checkup reminders, and care tips.
-
----
-
-## In-App Purchases
-
-Kuzucuk offers optional voluntary supporter tip packages (*Buy a Coffee*, *Development Support*, *Golden Parent Support*). Purchases are securely processed by **Google Play Billing** (Android) and **Apple StoreKit** (iOS). We do not collect or store your payment card information.
+- **Microphone:** (1) *Baby Monitor* analyzes sound levels in real time on-device, **never recording or uploading**; (2) *Voice Studio* saves only clips you record locally as `.m4a` files in private app storage.
+- **Camera & Gallery (System Picker):** Used solely for photos/videos you choose for "Memories" or profiles, stored locally in private app storage. Broad gallery access (`READ_MEDIA_IMAGES`) is not requested on Android.
+- **Notifications & Background Services:** Local notifications for care reminders; Android Foreground Services (`MICROPHONE`, `DATA_SYNC`, `MEDIA_PLAYBACK`) for monitor, live timers, and soothing audio playback.
+- **Retention:** Local data stays on your device until deleted or uninstalled. Feedback form emails are deleted once resolved and the reasonable archive period ends, or upon your erasure request. Firebase diagnostics follow Google's default retention schedule.
 
 ---
 
-## Background Services
+## 6. Age Eligibility & Children's Privacy
 
-To enable the baby monitor, live sleep/feeding timers, and background soothing sound playback, the app uses Android's Foreground Service API (`DATA_SYNC`, `MEDIA_PLAYBACK`, `MICROPHONE`).
-
----
-
-## Log Data and Third-Party Services
-
-Kuzucuk uses the following limited third-party services. All transmissions are encrypted in transit (HTTPS/TLS), and data is **not** shared for advertising or sold:
-
-1. **Firebase Crashlytics & Firebase Analytics (Google):** Collects anonymous crash logs, diagnostics, and basic app interaction metrics to fix bugs and improve reliability. Advertising ID (`AD_ID`) permission is removed.
-2. **Google Play Billing / Apple StoreKit:** Used to process and verify optional voluntary supporter purchases and purchase history.
-3. **Formspree:** Only when you voluntarily submit the in-app **Contact / Feedback** form, your message and optional email address are delivered to us via Formspree so we can respond.
+Kuzucuk is intended exclusively for parents and adult legal caregivers aged **18 or older**. The app is not directed at children, and individuals under 18 should not directly create profiles or enter data. Information about babies must be entered only by a parent or legal guardian.
 
 ---
 
-## Security
+## 7. Data Deletion & Erasure {#data-deletion}
 
-We value your trust. Local app data is stored in Android's Room database and platform secure storage. External transmissions use TLS/HTTPS encryption in transit.
-
----
-
-## Children's Privacy
-
-Kuzucuk is designed for **parents and caregivers aged 18+**. The app does not knowingly collect personally identifiable information from **children under 13**.
+1. **In-App Reset:** Use **Settings → Data Backup & Export → "Reset All Data"** to permanently erase all local profiles, logs, memories, voice recordings, local backups, and preferences. On Android, this also immediately disables diagnostic collection for the active session.
+2. **Uninstalling the App:** Removes the local database and private media folders via the OS.
+3. **External Backups & Feedback Messages:** Manual JSON exports and iOS iCloud Drive backups (`kuzucuk_backup.db`) remain in your own account/location and are managed by you. To request deletion of feedback emails sent via Formspree, contact **`sugar.studio.tr@gmail.com`**.
 
 ---
 
-## Data Deletion {#data-deletion}
+## 8. Your Rights (KVKK Art. 11 / GDPR)
 
-**Kuzucuk (Sugar Studio)** does not create user accounts. You retain full control over your data:
+You may contact us to:
 
-1. **In-app deletion:** Open **Settings → Reset All Data** to immediately and permanently remove all local baby profiles, logs, voice recordings, memories, and preferences.
-2. **Uninstalling the app:** Removing Kuzucuk deletes the local database and all app-private media from your device.
-3. **Feedback deletion request:** To request deletion of a voluntarily submitted feedback message or email address, email **`sugar.studio.tr@gmail.com`** with the subject **"Kuzucuk Data Deletion Request"**. Requests are processed within 30 days.
+- Learn whether your personal data is processed and request information about it,
+- Learn the purpose of processing and whether data is used accordingly,
+- Know the third parties to whom data is transferred domestically or abroad,
+- Request rectification of incomplete or inaccurate data,
+- Request erasure or destruction of data under applicable law (KVKK Art. 7),
+- Request notification of rectification/erasure to third parties receiving the data,
+- Object to adverse results arising solely from automated analysis and withdraw consent anytime,
+- Claim compensation for damages arising from unlawful processing.
 
-**Deleted vs. retained data:**
-- **Deleted:** All local baby/tracking/memory/audio records (immediately) and requested feedback/contact submissions (within 30 days).
-- **Auto-purged / store-managed:** Anonymous Firebase Crashlytics/Analytics telemetry contains no personal identifiers and expires under Firebase retention schedules. Purchase records required for accounting are managed by Google Play / Apple.
-
----
-
-## Changes to This Policy
-
-We may update our Privacy Policy from time to time. Changes will be announced by updating the "Last updated" date at the top of this page.
+Submit requests to **`sugar.studio.tr@gmail.com`**. Requests are answered free of charge within **30 days**.
 
 ---
 
-## Contact Us
+## 9. Changes to This Policy
 
-**Email:** sugar.studio.tr@gmail.com
+We may update this policy as needed. Updates are published on this page with the updated date and version number.
 
 </div>
